@@ -1,1 +1,1 @@
-# ai-setup
+# AI-Learning-Journey
